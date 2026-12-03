@@ -11,6 +11,3 @@ dist
 
 # Typescript
 *.tsbuildinfo
-
-# AI
-graphify-out
